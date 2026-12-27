@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Repeated-root quartics are allowed in the definition and deliberately excluded from the counterexample domain.",
+      "clause": "negative",
+      "conclusion": "An affirmative proof rejects every possible candidate over the rational field.",
+      "definitions": "A witness would be one polynomial together with its degree, root count and universal derivative condition.",
+      "dependencies": "Negating the complete existential preserves the logical force of the conjecture in the source.",
+      "hypotheses": "The exclusion applies only after imposing all of the quartic conditions simultaneously.",
+      "nonvacuity": "A product of four distinct rational linear factors satisfies the degree and root count hypotheses alone.",
+      "quantifiers": "The conjecture denies a single existential witness with all three required properties.",
+      "scope_and_credit": "This is Conjecture 1 in the January 1999 manuscript and Conjecture 1.1 in Flynn.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Passing to real or complex coefficients would give a different condition and is outside the frozen statement.",
+      "clause": "field",
+      "conclusion": "Split factors account for all roots over the rational field, matching the original question.",
+      "definitions": "The coefficient field is the rational numbers and splitting takes place over that field.",
+      "dependencies": "Mathlib's splitting predicate over the rational field is the required algebraic condition.",
+      "hypotheses": "The source's discussion of other coefficient fields does not alter this particular conjecture.",
+      "nonvacuity": "Products of rational linear factors give plentiful actual degree-four candidates.",
+      "quantifiers": "The entire polynomial quantifier ranges over univariate polynomials with rational coefficients.",
+      "scope_and_credit": "The Garden's displayed conjecture explicitly fixes rational coefficients, following Buchholz and MacDougall.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A constant cannot qualify even though its nonzero derivative conditions can be trivial.",
+      "clause": "degree",
+      "conclusion": "The candidate is a quartic before any derivatives are considered.",
+      "definitions": "Coefficient degrees are the ordinary degrees of a nonzero polynomial.",
+      "dependencies": "The input degree is determined before the iterated derivative is taken.",
+      "hypotheses": "The degree equation rules out zero and all lower-degree polynomials.",
+      "nonvacuity": "Products of four monic linear factors have degree four and are within the quantified domain.",
+      "quantifiers": "Each candidate must have polynomial natural degree exactly four.",
+      "scope_and_credit": "The source distinguishes the degree-four question from the companion quintic settled by Flynn.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A quartic with one doubled root has at most three distinct roots and cannot qualify.",
+      "clause": "distinct",
+      "conclusion": "All four roots must be distinct and simple in the quartic case.",
+      "definitions": "The multiset of rational roots is converted to a finite set to discard multiplicity.",
+      "dependencies": "The root multiplicity sum is bounded by degree, so no additional possible root is left after four distinct roots.",
+      "hypotheses": "Degree four bounds the number of roots and a finite-set count of four uses the full degree.",
+      "nonvacuity": "A quartic with rational roots zero, one, two and three realizes the four-root premise.",
+      "quantifiers": "Exactly four distinct rational roots are counted in the finite root set.",
+      "scope_and_credit": "This is the four-simple-root row of the original manuscript's table.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order three the polynomial is linear, at order four it is constant and later derivatives vanish.",
+      "clause": "orders",
+      "conclusion": "The two formulations impose the same all-order condition on the quartic and its derivatives.",
+      "definitions": "Iteration of the formal derivative gives the original polynomial at order zero.",
+      "dependencies": "In characteristic zero, differentiation lowers the degree of a nonconstant polynomial by one.",
+      "hypotheses": "The splitting premise applies to nonzero iterates only, including the original degree-four polynomial.",
+      "nonvacuity": "A fourth power of one rational linear factor illustrates the definition on a quartic with repeated roots.",
+      "quantifiers": "The target quantifies over every natural derivative order, including order zero.",
+      "scope_and_credit": "The opening Garden sentence includes the polynomial itself and all its nonzero derivatives.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The fourth derivative is a nonzero constant and the fifth derivative is identically zero.",
+      "clause": "nonzero",
+      "conclusion": "The implication deliberately exempts the vanishing higher derivatives from the splitting requirement.",
+      "definitions": "Zero here refers to the entire derivative polynomial, not to an evaluated derivative at one point.",
+      "dependencies": "A nonzero rational constant splits trivially, agreeing with the absence of any roots.",
+      "hypotheses": "The stable input is nonzero by degree four, but higher iterates can be identically zero.",
+      "nonvacuity": "For a monic quartic the fourth derivative equals twenty-four and imposes no roots.",
+      "quantifiers": "For each order the target only imposes splitting on a nonzero derived polynomial.",
+      "scope_and_credit": "The nonzero restriction occurs explicitly in the first paragraph of the Garden entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A nonzero constant has no roots, so its splitting condition is automatically satisfied.",
+      "clause": "rational",
+      "conclusion": "Every root of the polynomial and its nonzero derivatives is represented by a rational linear factor.",
+      "definitions": "Splitting means complete factorization into a nonzero constant and rational linear factors.",
+      "dependencies": "Over the rational field, complete splitting is equivalent to all roots over an algebraic closure lying in the base field.",
+      "hypotheses": "The field is fixed before all derivative orders are evaluated.",
+      "nonvacuity": "A rational linear polynomial and all its nonzero derivatives satisfy the stated definition.",
+      "quantifiers": "For every nonzero derivative all of its roots must be rational.",
+      "scope_and_credit": "The rationality clause is the defining property in the original manuscript as well as the Garden.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1cfb403023edab43b687bf4cea0f16af21f93d70d20991a04f6d71b46732558e",
+  "repository": "lean4human/L4H-20261227-192349-D468-QuarticWithFourDistinctRationalRootsAndSplitDerivatives",
+  "reviewer_operation": "site-review-iDWlf8gdQuPt_h7ErKXVVHqcsF6Y8Nrk5hhLn4k6UzQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The seven clauses fix negation, field, exact quartic degree, four distinct rational roots, and splitting of the original and every nonzero derivative. They cover both the input and its derivatives and preserve the exact open claim from the dated manuscript. The older quintic theorem and repeated-root classification do not apply to this domain.",
+  "source_digest": "3b57923cf67960b8761a9c566658e4ab92e0f4a192b5a3983fdb77de89352aff",
+  "target_id": "proposition"
+}
