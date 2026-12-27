@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-192349-D468-QuarticWithFourDistinctRationalRootsAndSplitDerivatives",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "883f0059a7009daf1183eb59a7cccbdc7f18abf5aea37be3f4992f2ef799b80e",
+      "source": {
+        "revision": "f3a2f9890529518b87d8a31477839801c3c56383",
+        "path": "README.md",
+        "sha256": "3b57923cf67960b8761a9c566658e4ab92e0f4a192b5a3983fdb77de89352aff",
+        "authors": [
+          "Ralph H. Buchholz",
+          "James A. MacDougall"
+        ],
+        "locator": "Quartic rationally derived polynomials, opening definition and Conjecture paragraph",
+        "prior_credit": "Ralph H. Buchholz and James A. MacDougall stated the conjecture in their January 1999 manuscript. The Garden post was submitted by mdevos. E. V. Flynn settled the companion quintic case. Hiroki Fukui classified quartics with repeated roots and explicitly left the four distinct roots case open."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is no polynomial $p\\in\\mathbb{Q}[x]$ of degree four with four distinct roots such that every root of $p$ and every root of each of its nonzero derivatives is rational.",
+          "title": "Rational roots of a quartic and all its nonzero derivatives",
+          "value": "The question asks whether splitting at every derivative order rules out four distinct roots of the original quartic."
+        },
+        "zh": {
+          "statement": "不存在这样的四次多项式 $p\\in\\mathbb{Q}[x]$，使得它有四个互不相同的根，且它本身和各阶非零导数的根全是有理数。",
+          "title": "四次多项式及其各阶非零导数的有理根猜想",
+          "value": "原多项式及各阶非零导数都在有理数域上完全分解，这能否排除原四次多项式有四个不同根的情形？"
+        }
+      }
+    }
+  }
 }
