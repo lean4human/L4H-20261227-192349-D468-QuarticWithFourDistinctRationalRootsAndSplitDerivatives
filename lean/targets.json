@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "883f0059a7009daf1183eb59a7cccbdc7f18abf5aea37be3f4992f2ef799b80e",
-      "source": {
-        "revision": "f3a2f9890529518b87d8a31477839801c3c56383",
-        "path": "README.md",
-        "sha256": "3b57923cf67960b8761a9c566658e4ab92e0f4a192b5a3983fdb77de89352aff",
-        "authors": [
-          "Ralph H. Buchholz",
-          "James A. MacDougall"
-        ],
-        "locator": "Quartic rationally derived polynomials, opening definition and Conjecture paragraph",
-        "prior_credit": "Ralph H. Buchholz and James A. MacDougall stated the conjecture in their January 1999 manuscript. The Garden post was submitted by mdevos. E. V. Flynn settled the companion quintic case. Hiroki Fukui classified quartics with repeated roots and explicitly left the four distinct roots case open."
-      },
       "reading": {
         "en": {
           "statement": "There is no polynomial $p\\in\\mathbb{Q}[x]$ of degree four with four distinct roots such that every root of $p$ and every root of each of its nonzero derivatives is rational.",
@@ -36,7 +23,44 @@
           "title": "四次多项式及其各阶非零导数的有理根猜想",
           "value": "原多项式及各阶非零导数都在有理数域上完全分解，这能否排除原四次多项式有四个不同根的情形？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Order zero is the original polynomial. A nonzero constant has no roots. Derivatives that vanish identically are excluded. Distinctness is imposed only on the initial four roots.",
+        "correspondence": {
+          "conclusion": "No quartic meets all these conditions together.",
+          "correspondence": "The degree test fixes four. Four distinct rational roots exhaust the possible roots of a quartic. Iteration begins at zero so the splitting test includes the original polynomial as well as every nonzero derivative.",
+          "definitions": "Splitting over the rationals says that all roots in an algebraic closure are rational. Converting the multiset of rational roots to a finite set counts a repeated value only once.",
+          "hypotheses": "Derivatives are formal derivatives of all positive orders. Roots are considered in an algebraic closure of the rationals. The requirement of four distinct roots applies to the original polynomial.",
+          "reviewer": "site-review-iDWlf8gdQuPt_h7ErKXVVHqcsF6Y8Nrk5hhLn4k6UzQ",
+          "scope": "No restriction on the leading coefficient or constant term is added. The classification mentioned in the discussion motivates the conjecture. The page gives no separate list of classes or additional classification question.",
+          "source_statement": "There is no polynomial $p\\in\\mathbb{Q}[x]$ of degree four with four distinct roots such that every root of $p$ and every root of each of its nonzero derivatives is rational."
+        },
+        "dependencies": "Polynomial degree, roots, finite sets, iteration of the formal derivative and splitting over the rationals.",
+        "domains": "Univariate polynomials over the rational numbers and all natural orders of differentiation.",
+        "evidence": {
+          "audit_sha256": "b6f7df2405c4e96ae39a905a443e9b3fc68adc92cd1c84ebef69f1cee4432637",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1cfb403023edab43b687bf4cea0f16af21f93d70d20991a04f6d71b46732558e"
+        },
+        "nonvacuity": "The product of the four linear factors with roots zero, one, two and three has degree four and four distinct rational roots. The derivative conditions are additional.",
+        "preparer": "site-publication-f3a2f9890529518b87d8a31477839801c3c56383",
+        "reviewer": "site-review-iDWlf8gdQuPt_h7ErKXVVHqcsF6Y8Nrk5hhLn4k6UzQ",
+        "source_sha256": "3b57923cf67960b8761a9c566658e4ab92e0f4a192b5a3983fdb77de89352aff",
+        "target_digest": "883f0059a7009daf1183eb59a7cccbdc7f18abf5aea37be3f4992f2ef799b80e"
+      },
+      "source": {
+        "authors": [
+          "Ralph H. Buchholz",
+          "James A. MacDougall"
+        ],
+        "locator": "Quartic rationally derived polynomials, opening definition and Conjecture paragraph",
+        "path": "README.md",
+        "prior_credit": "Ralph H. Buchholz and James A. MacDougall stated the conjecture in their January 1999 manuscript. The Garden post was submitted by mdevos. E. V. Flynn settled the companion quintic case. Hiroki Fukui classified quartics with repeated roots and explicitly left the four distinct roots case open.",
+        "revision": "f3a2f9890529518b87d8a31477839801c3c56383",
+        "sha256": "3b57923cf67960b8761a9c566658e4ab92e0f4a192b5a3983fdb77de89352aff"
+      },
+      "state": "ready",
+      "target_digest": "883f0059a7009daf1183eb59a7cccbdc7f18abf5aea37be3f4992f2ef799b80e"
     }
   }
 }
